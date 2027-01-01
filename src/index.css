@@ -1,0 +1,12 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+#root{
+  
+}
+@media screen and (min-width:567px){
+  #root{
+    display: block;
+  }
+}
